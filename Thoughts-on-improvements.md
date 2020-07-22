@@ -8,3 +8,9 @@ How can we deal with this?
 * FLTK is no longer available on the Mac. We should think, in case of examples that need to use frontends, how to resolve that
 
 * we should take care of not uploading too much samples, as the manual might become a big downloads. Also, using the same set of samples shows better what is happening in the simple example. For musical examples, this might be different, but then that sample should be available in the examples folder
+
+* same header for all the examples?
+ sr = ?
+ kr = ?
+ nchnls = 2
+ 0dbfs  = 1
