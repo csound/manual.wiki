@@ -10,6 +10,7 @@ How can we deal with this?
 (tgrey): Perhaps we wrap the parts that need to be at that rate in a udo with setksmps=1?  if it's even needed... will take a look too.
 
 * (tgrey):The part about "i did not want to touch much on already existing examples out of respect for the creator" warrant's it's own discussion.  I'm of the mind that for this effort any creators of examples that would like to keep work in the manual can be contributing to this effort with us, otherwise we should feel empowered to make changes as needed.  Thoughts?
+(menno): some of those examples are untouched as the creator is no longer alive or is also the creator of the opcode in this example itself...first of all, they should just work out of box, that' s for sure. 
 
 * FLTK is no longer available on the Mac. We should think, in case of examples that need to use frontends, how to resolve that
 (tgrey): call me label crazy, but i think FLTK should get a label and we can identify them and replace them too. ;)
@@ -23,4 +24,4 @@ How can we deal with this?
  nchnls = 2
  0dbfs  = 1
 (tgrey): i think all of these could be guides for future examples, but we should be very careful if we change any existing examples.  iirc some opcodes don't respect 0dbfs.  so again, there may be exceptions, but targeting 1 for most examples seems logical too.  I think sr=44100 is logical for compatibility.
-(tgrey): kr or ksmps?  personally i've found myself using the latter more.  i like it because it allows krate to scale automatically with sr if it's adjusted for a different user for whatever reason.
+(tgrey): kr or ksmps?  personally i've found myself using the latter more.  i like it because it allows krate to scale automatically with sr if it's adjusted for a different user for whatever reason.(menno): +1
