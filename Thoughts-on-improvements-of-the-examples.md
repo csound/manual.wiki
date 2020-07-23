@@ -13,7 +13,7 @@ How can we deal with this?
 (menno): some of those examples are untouched as the creator is no longer alive or is also the creator of the opcode in this example itself...first of all, they should just work out of box, that' s for sure. 
 
 * FLTK is no longer available on the Mac. We should think, in case of examples that need to use frontends, how to resolve that
-(tgrey): call me label crazy, but i think FLTK should get a label and we can identify them and replace them too. ;)
+(tgrey): call me label crazy, but i think FLTK should get a label and we can identify them and replace them too. ;)(menno): there are quite a few FLTK opcodes in the manual, we should decide if they are deprecated or not and move them over to that section of the manual
 
 * we should take care of not uploading too much samples, as the manual might become a big downloads. Also, using the same set of samples shows better what is happening in the simple example. For musical examples, this might be different, but then that sample should be available in the examples folder
 (tgrey): agreed, i feel like we should include some caveats that musical examples are single file and within a rough time limit.  for example, as much as i love electric priest, that's very long for an example.  maybe we could take an excerpt?
