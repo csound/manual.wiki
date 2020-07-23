@@ -10,6 +10,6 @@ Currently there are a two methods for reporting any opcodes that need our attent
 *   You can open an issue on github against the manual here: https://github.com/csound/manual/issues/new
 *   You can report it to us in #manual on Slack
 
-If you would like to contribute to this effort please contact Menno or I directly through Slack, or open an issue on GitHub.  We don't know what kind of workload we are unleashing upon ourselves, but surely any help from others would be welcome and appreciated!
+If you would like to contribute to this effort you can reach out to us in those same locations with an offer to volunteer.  We don't know what kind of workload we are unleashing upon ourselves, but surely any help from others would be welcome and appreciated!
 
 Thanks for helping us identify areas we can help improve our reference materials!
