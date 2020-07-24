@@ -1,6 +1,15 @@
 * **examples should just work out of box.**  (tgrey):The part about "i did not want to touch much on already existing examples out of respect for the creator" warrant's it's own discussion.  I'm of the mind that for this effort any creators of examples that would like to keep work in the manual can be contributing to this effort with us, otherwise we should feel empowered to make changes as needed.
 (menno)Caveat: some of those examples are untouched as the creator is no longer alive or is also the creator of the opcode in this example itself.
 
+* **Example filenames:**
+(tgrey): the filename are currently a suggestion, feel free to comment:
+  If only one example file used:
+*     opcodename.csd
+  If there are multiple examples:
+*     opcodename-simple.csd
+*     opcodename-advanced.csd
+*     opcodename-musical.csd
+
 * **FLTK is no longer available** on the Mac. FLTK should get a label so we can identify them and replace the examples (menno): there are quite a few FLTK opcodes in the manual, we could _at one point decide if they are deprecated or not_ and move them over to that section of the manual
 
 * we should take care of **not uploading too much samples**, as the manual might become a big downloads. Also, using the same set of samples shows better what is happening in the simple example. For musical examples, this might be different, but then that sample should be available in the examples folder
