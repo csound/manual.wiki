@@ -2,7 +2,7 @@
 (menno)Caveat: some of those examples are untouched as the creator is no longer alive or is also the creator of the opcode in this example itself.
 
 * **Example filenames:**
-(tgrey): the filename are currently a suggestion, feel free to comment:
+ the filename are currently a suggestion, feel free to comment:
   If only one example file used:
 *     opcodename.csd
   If there are multiple examples:
