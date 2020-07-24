@@ -23,3 +23,5 @@
  0dbfs  = 1`
 
 all of these could be guides for future examples, but we should be very careful if we change any existing examples.  iirc some opcodes don't respect 0dbfs.  There may be exceptions: soem examples require sr = 96000 in case of aliasing. In that case i think it might be worth to add a comment why this sr is so high. AND we need to be careful changing examples historically. AND Perhaps we wrap the parts that need to be at that rate in a udo with setksmps=1
+
+* send out a message to the forum on a regular basis, and to ask people to send in their reactions on existing, bad or missing examples or asking for musical examples
