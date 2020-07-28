@@ -18,7 +18,7 @@
 * **in principle, same header for all the examples**
 
 `sr = 44100
- ksmps = 10
+ ksmps = 32
  nchnls = 2
  0dbfs  = 1`
 
