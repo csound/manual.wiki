@@ -4,11 +4,11 @@
 * **Example filenames:**
  the filename are currently a suggestion, feel free to comment:
   If only one example file used:
-*     opcodename.csd
+*     opcodename.csd - the most basic display of the essence of the opcode. Why does this opcodes exist? Why is it different from other (similar) opcodes, who needs it?
   If there are multiple examples:
-*     opcodename-simple.csd
-*     opcodename-advanced.csd
-*     opcodename-musical.csd
+*     opcodename-simple.csd - the most basic display of the essence of the opcode. Why does this opcodes exist? Why is it different from other (similar) opcodes, who needs it?
+*     opcodename-advanced.csd - in what kind of situation/environment is the opcode needed? What is its interaction with other code?
+*     opcodename-musical.csd - a cool musical gesture
 
 * **FLTK is no longer available** on the Mac. FLTK should get a label so we can identify them and replace the examples (menno): there are quite a few FLTK opcodes in the manual, we could _at one point decide if they are deprecated or not_ and move them over to that section of the manual
 
