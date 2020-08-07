@@ -4,5 +4,7 @@ This is the task of the Csound manual team.
 * thinking about new repo and a **better presentation** on the website **for compositions** in or/sco or csd. Also: FLAC files?
 There are a few websites already, containing these older compositions. Copyright?? What about recent compositions??
 How to expose these compositions better on the Csound opening page??
+
 Further discussion specific to full length musical pieces: https://github.com/csound/manual/wiki/Showcase-Discussion
+
 (tgrey): Re: FLAC Personally, I think we should avoid storing rendered versions in the repository... or if we do, it needs to be somewhere other than where the code lives.  That way someone who wants to clone and download the code isn't stuck with gigs of music too.
