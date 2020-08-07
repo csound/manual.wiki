@@ -10,7 +10,7 @@
 *     opcodename-advanced.csd - in what kind of situation/environment is the opcode needed? What is its interaction with other code?
 *     opcodename-musical.csd - a cool musical gesture
 
-* **FLTK is no longer available** on the Mac. FLTK should get a label so we can identify them and replace the examples (menno): there are quite a few FLTK opcodes in the manual, we could _at one point decide if they are deprecated or not_ and move them over to that section of the manual
+* **FLTK is no longer available** on the Mac. FLTK should get a label so we can identify them and replace the examples (menno): there are quite a few FLTK opcodes in the manual, we could _at one point decide if they are deprecated or not_ and move them over to that section of the manual.  Lengthier discussions about FLTK here: https://github.com/csound/manual/wiki/FLTK-no-longer-supported-by-all-platforms--how-to-deal-with-it%3F
 
 * we should take care of **not uploading too much samples**, as the manual might become a big downloads. Also, using the same set of samples shows better what is happening in the simple example. For musical examples, this might be different, but then that sample should be available in the examples folder
 (tgrey): agreed, i feel like we should include some caveats that musical examples are single file and within a rough time limit.  for example, as much as i love electric priest, that's very long for an example.  maybe we could take an excerpt?(menno): excerpt is fine, but we should as permission to do so from the creator of that piece. And add a comment that it IS an excerpt. Better is to have musical examples that are not part of anything, so we won' t have to chase people that are gone for over 20 years...
