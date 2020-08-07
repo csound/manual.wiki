@@ -2,3 +2,4 @@
 
 * thinking about new repo and a **better presentation** on the website **for compositions** in or/sco or csd. Also: FLAC files?
 There are a few websites already, containing these older compositions. Copyright?? What about recent compositions??
+How to expose these compositions better on the Csound opening page??
