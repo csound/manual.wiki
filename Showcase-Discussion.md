@@ -10,6 +10,12 @@ http://freaknet.org/martin/audio/csound/
 
 (tgrey): I will start emailing authors to ask for permission to include these.  I will cc Dr.B on examples that are his students as well.
 
+**present csound music repos**
+
+https://csound.com/listen.html
+
+(menno) why not expand this csound music place with csds and downloads?
+ 
 **Logistics:**
 Do we become the caretakers of the repository, or should we grant access to anyone that wants to add material so they can edit or delete it as needed?
 (tgrey): it's more work to maintain it privately with volunteers, but not much.  i vote for it being maintained by us (and whoever else volunteers) rather than leaving it to composers.
