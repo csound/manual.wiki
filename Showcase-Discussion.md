@@ -15,7 +15,9 @@ http://freaknet.org/martin/audio/csound/
 https://csound.com/listen.html
 
 (menno) why not expand this csound music place with csds and downloads?
- 
+
+(tgrey): i think linking to the github repository there is a great idea, i also think having rendered versions on soundcloud, youtube, bandcamp, etc linked here would be great too.  but the more i use github the more i think it makes sense to store the actual code here (version/revision control, issue tracking, etc).
+
 **Logistics:**
 Do we become the caretakers of the repository, or should we grant access to anyone that wants to add material so they can edit or delete it as needed?
 (tgrey): it's more work to maintain it privately with volunteers, but not much.  i vote for it being maintained by us (and whoever else volunteers) rather than leaving it to composers.
