@@ -6,7 +6,7 @@
   If only one example file used:
 *     opcodename.csd - the most basic display of the essence of the opcode. Why does this opcodes exist? Why is it different from other (similar) opcodes, who needs it?
   If there are multiple examples:
-*     opcodename-simple.csd - the most basic display of the essence of the opcode. Why does this opcodes exist? Why is it different from other (similar) opcodes, who needs it?
+*     opcodename.csd - the most basic display of the essence of the opcode. Why does this opcodes exist? Why is it different from other (similar) opcodes, who needs it?
 *     opcodename-advanced.csd - in what kind of situation/environment is the opcode needed? What is its interaction with other code?
 *     opcodename-musical.csd - a cool musical gesture
 
