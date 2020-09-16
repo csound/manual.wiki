@@ -1,6 +1,16 @@
 * **examples should just work out of box.**  (tgrey):The part about "i did not want to touch much on already existing examples out of respect for the creator" warrant's it's own discussion.  I'm of the mind that for this effort any creators of examples that would like to keep work in the manual can be contributing to this effort with us, otherwise we should feel empowered to make changes as needed.
 (menno)Caveat: some of those examples are untouched as the creator is no longer alive or is also the creator of the opcode in this example itself.
 
+* (Stefano) I also think would be better **to link same kind of opcode** to the same example with all the variants:
+
+`outq1, outq2, outq3, outq4`
+
+`ampdb, ampdbfs, db, dbamp, dbfsamp`
+
+`….`
+
+`….`
+
 * **Example filenames:**
  the filename are currently a suggestion, feel free to comment:
   If only one example file used:
