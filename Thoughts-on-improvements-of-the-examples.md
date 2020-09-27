@@ -7,7 +7,7 @@
 
 `ampdb, ampdbfs, db, dbamp, dbfsamp`
 
-`….`
+`in32, inh, etc`
 
 `….`
 
