@@ -31,3 +31,8 @@
 *	0dbfs
 *	incorrect headers (for example, 20 opcodes output to oscil.wav)
 *	any others?
+
+
+Meeting notes:
+
+Todo:
