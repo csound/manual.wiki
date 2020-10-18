@@ -12,6 +12,8 @@
 
 * 460, 454, 453, 452, 440, 439, 206 not highlighted
 
+* Loris
+
 (tgrey):
 1. project workflow feedback?
 * 	useful, not useful?
