@@ -12,7 +12,7 @@
 
 * 460, 454, 453, 452, 440, 439, 206 not highlighted
 
-* Loris
+* Loris: yes in manual, no as opcode --> deprecated section!
 
 (tgrey):
 1. project workflow feedback?
