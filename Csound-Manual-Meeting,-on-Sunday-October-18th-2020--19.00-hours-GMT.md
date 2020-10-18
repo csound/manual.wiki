@@ -39,4 +39,5 @@ Meeting notes:
 
 Todo:
 tgrey: find long FLTK example,
-Stefano: kr example
+Stefano: kr example,
+Menno: ask Steven tied notes,
