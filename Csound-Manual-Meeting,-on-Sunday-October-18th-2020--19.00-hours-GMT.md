@@ -39,6 +39,6 @@ Meeting notes:
 
 Todo:
 tgrey: find long FLTK example,
-Stefano: kr example, A4 + reliable and academic info
+Stefano: kr example, A4 + reliable and academic info, sensekey non-FLTK
 Menno: ask Steven tied notes, ElectricPriest, midi21 Maldonado+Iain
 Kevin: realtime rendering manual examples, date example, HDF5??read&write
