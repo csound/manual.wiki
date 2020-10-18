@@ -39,6 +39,6 @@ Meeting notes:
 
 Todo:
 tgrey: find long FLTK example,
-Stefano: kr example,
+Stefano: kr example, A4 + reliable and academic info
 Menno: ask Steven tied notes, ElectricPriest
 Kevin: realtime rendering manual examples, date example
