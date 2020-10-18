@@ -1,3 +1,4 @@
+(Menno):
 * **FLTK opcodes**:
 1. ask Csound forum about present status of FLTK in Csound, also expected future status
 2. if FLTK will no longer be a part of Csound --> change the 8 FLTK example in manual and move all FLTK opcodes to Deprecated Section
@@ -10,3 +11,23 @@
 * check Dr.B remarks on wterrain2 and cntCreate. Just checked wterrain2 and i do not see the opcode in my build from October 15th. Regarding the cntCreate example, i copied it to a new issue so it won't get lost
 
 * 460, 454, 453, 452, 440, 439, 206 not highlighted
+
+(tgrey):
+1. project workflow feedback?
+* 	useful, not useful?
+* 	anything to add/change/delete if continuing to use it?
+
+2. FLTK - can we finally come to an agreement, this seems to come up every discussion:
+*	find all FLTK examples 
+*	tag the examples
+*	write replacement non FLTK examples
+*	move old example.csd to example-FLTK.csd
+*	wait for deprecation officially in core
+*	all examples to delete are now easily identified by filename :)
+
+3. long term batch changes:
+*	who wants to participate, if anyone?
+*	ksmps / kr
+*	0dbfs
+*	incorrect headers (for example, 20 opcodes output to oscil.wav)
+*	any others?
