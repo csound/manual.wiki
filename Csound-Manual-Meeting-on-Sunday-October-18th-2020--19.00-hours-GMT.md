@@ -43,4 +43,4 @@ _tgrey: long FLTK example = FLpanel-sensekey2.csd , realtime rendering manual ex
 
 _Stefano: kr example, A4 + reliable and academic info, sensekey non-FLTK_
 
-_Menno: ask Steven tied notes, ElectricPriest, midi21 Maldonado+Iain, syntax highlight John_
+_Menno: ask Steven tied notes, ElectricPriest, midi21 Maldonado+Iain, SoundFont examples
