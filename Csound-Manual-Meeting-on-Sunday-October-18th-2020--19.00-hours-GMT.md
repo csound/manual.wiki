@@ -39,7 +39,7 @@
 
 **Meeting notes:**
 
-_tgrey: long FLTK example = FLpanel-sensekey2.csd , realtime rendering manual examples, HDF5??read&write_
+_tgrey: long FLTK example = FLpanel-sensekey2.csd , realtime rendering manual examples (talk to the web ide guys about getting the ability to play examples in the web page), HDF5??read&write_
 
 _Stefano: _
 
