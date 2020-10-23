@@ -43,4 +43,4 @@ _tgrey: long FLTK example = FLpanel-sensekey2.csd , realtime rendering manual ex
 
 _Stefano: kr example, A4 + reliable and academic info, sensekey non-FLTK_
 
-_Menno: ask Steven tied notes, extract musical portion from ElectricPriest (fof)_
+_Menno: Steven tied notes must be converted to a musical eaxmple
