@@ -39,8 +39,8 @@
 
 **Meeting notes:**
 
-_tgrey: long FLTK example = FLpanel-sensekey2.csd , realtime rendering manual examples, date example, HDF5??read&write_
+_tgrey: long FLTK example = FLpanel-sensekey2.csd , realtime rendering manual examples, HDF5??read&write_
 
-_Stefano: kr example, A4 + reliable and academic info, sensekey non-FLTK_
+_Stefano: _
 
-_Menno: Steven tied notes must be converted to a musical eaxmple
+_Menno: Steven tied notes must be converted to a musical example_
