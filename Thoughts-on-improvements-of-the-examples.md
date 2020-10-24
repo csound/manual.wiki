@@ -51,7 +51,7 @@ all of these could be guides for future examples, but we should be very careful 
 
 * Jacko opcodes should link to example at https://csound.com/manual/JackoOpcodes.html
 
-* add a section of the manual that discusses the caveats of the frontends
+* add a section of the manual that discusses **the caveats of the frontends**
 
 * (Stefano) I also think would be better **to link same kind of opcode** to the same example with all the variants:
 
