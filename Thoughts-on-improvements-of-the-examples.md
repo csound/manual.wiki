@@ -9,7 +9,7 @@
 
 on the 3 main platform OSX, Windows and Linux
 
-* **in principle, same header for all the examples**
+* **same header for all the examples**
 
     `sr = 44100`
 
