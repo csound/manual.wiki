@@ -49,7 +49,7 @@ all of these could be guides for future examples, but we should be very careful 
 
 * send out **a message to the forum on a regular basis**, and to ask people to send in their reactions on existing, bad or missing examples or asking for musical examples
 
-* Jacko opcodes should link to example at https://csound.com/manual/JackoOpcodes.html
+* **Jacko opcodes** should link to example at https://csound.com/manual/JackoOpcodes.html
 
 * add a section of the manual that discusses **the caveats of the frontends**
 
