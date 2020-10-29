@@ -1,0 +1,4 @@
+- what happened since the last Meeting on Sunday October 18th?
+- Menno: soundfont issues
+- actually commit examples to the manual and which ones?
+- further low hanging fruit examples or otherwise
