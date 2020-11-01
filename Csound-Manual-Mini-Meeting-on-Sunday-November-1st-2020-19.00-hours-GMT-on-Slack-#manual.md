@@ -3,3 +3,6 @@
 - actually commit examples to the manual and which ones?
 - further low hanging fruit examples or otherwise
 - should our Meetings, even small ones, be published in the Csound forum?
+
+
+Kevin: batch the header and -iadc, oscil.wave, ksmps shoul be 32
