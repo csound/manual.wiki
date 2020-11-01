@@ -6,4 +6,5 @@
 
 
 Kevin: batch the header and -iadc, oscil.wave, ksmps should be 32, group of opcodes and compare them, update link to FLOSS manual,
+
 Cian: invitation csound forum
