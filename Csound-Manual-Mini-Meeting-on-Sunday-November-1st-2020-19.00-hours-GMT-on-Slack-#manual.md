@@ -5,4 +5,4 @@
 - should our Meetings, even small ones, be published in the Csound forum?
 
 
-Kevin: batch the header and -iadc, oscil.wave, ksmps shoul be 32
+Kevin: batch the header and -iadc, oscil.wave, ksmps should be 32
