@@ -5,4 +5,5 @@
 - should our Meetings, even small ones, be published in the Csound forum?
 
 
-Kevin: batch the header and -iadc, oscil.wave, ksmps should be 32,group of opcodes and compare them, update link to FLOSS manual
+Kevin: batch the header and -iadc, oscil.wave, ksmps should be 32, group of opcodes and compare them, update link to FLOSS manual,
+invitation csound forum
