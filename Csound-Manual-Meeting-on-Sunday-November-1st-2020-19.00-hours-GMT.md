@@ -1,4 +1,4 @@
-What happened since the last Meeting on Sunday October 18th?
+What happened since the last Meeting on Sunday October 18th? Results can be viewed on https://github.com/csound/manual/projects/1
 
 
 **Kevin:** 
