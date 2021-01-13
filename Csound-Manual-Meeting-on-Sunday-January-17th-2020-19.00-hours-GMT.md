@@ -1,3 +1,4 @@
 1. review of committed examples to manual
 2. how to deal with groups of opcodes and adding the same example to every member of this opcode, so that these opcodes can be compared
-3. future of Slack manual channel
+3. how to deal with musical examples
+4. future of Slack manual channel
