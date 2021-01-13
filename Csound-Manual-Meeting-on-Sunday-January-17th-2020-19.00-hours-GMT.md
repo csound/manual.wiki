@@ -1,6 +1,7 @@
 1. review of committed examples to manual
 2. how to deal with groups of opcodes and adding the same example to every member of this opcode, so that these opcodes can be compared
 3. how to deal with musical examples
+  - add new page in manual for these examples and add link from opcode to this musical example
 4. future of Slack manual channel
   - tgrey: the future for me is slack.  i'm not interested in moving for multiple reasons.
 5. time for a new request for musical examples
