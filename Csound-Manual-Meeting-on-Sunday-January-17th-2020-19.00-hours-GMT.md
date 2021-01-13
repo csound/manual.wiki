@@ -3,3 +3,4 @@
 3. how to deal with musical examples
 4. future of Slack manual channel
   - tgrey: the future for me is slack.  i'm not interested in moving for multiple reasons.
+5. time for a new request for musical examples
