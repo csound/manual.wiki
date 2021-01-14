@@ -8,3 +8,4 @@
 5. time for a new request for musical examples
 6. must the manual remain a 'scientific' model or can it - like FLOSS- show some unexpected examples as well
 7. Personally i think that, as it is now, this meeting is still for the 3 of us, so that some decisions can be made without a democratic process
+8. what about wanting to have a Play button for each example in the manual?
