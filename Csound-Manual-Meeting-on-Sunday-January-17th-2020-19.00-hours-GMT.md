@@ -6,3 +6,4 @@
 4. future of Slack manual channel
   - tgrey: the future for me is slack.  i'm not interested in moving for multiple reasons.
 5. time for a new request for musical examples
+6. must the manual remain a 'scientific' model or can it - like FLOSS- show some unexpected examples as well
