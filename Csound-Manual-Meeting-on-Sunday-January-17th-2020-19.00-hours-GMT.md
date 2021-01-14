@@ -1,11 +1,16 @@
 1. review of committed examples to manual
   - possible release in a month or so
 2. how to deal with groups of opcodes and adding the same example to every member of this opcode, so that these opcodes can be compared
+  -
 3. how to deal with musical examples
   - add new page in manual for these examples and add link from opcode to this musical example
 4. future of Slack manual channel
   - tgrey: the future for me is slack.  i'm not interested in moving for multiple reasons. Kevin is now owner of the Slack channel. Will other Csound channels be removed from Slack and #manual will be the only Slack Csound channel?
 5. time for a new request for musical examples
+  -
 6. must the manual remain a 'scientific' model or can it - like FLOSS- show some unexpected examples as well
+  -
 7. Personally i think that, as it is now, this meeting is still for the 3 of us, so that some decisions can be made without a democratic process
+  -
 8. what about wanting to have a Play button for each example in the manual? Which people to contact, what will it take, do we want this now or in the future?
+  -
