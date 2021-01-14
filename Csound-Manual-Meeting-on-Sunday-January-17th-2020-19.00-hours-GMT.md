@@ -10,7 +10,5 @@
   -
 6. must the manual remain a 'scientific' model or can it - like FLOSS- show some unexpected examples as well
   -
-7. Personally i think that, as it is now, this meeting is still for the 3 of us, so that some decisions can be made without a democratic process
-  -
-8. what about wanting to have a Play button for each example in the manual? Which people to contact, what will it take, do we want this now or in the future?
+7. what about wanting to have a Play button for each example in the manual? Which people to contact, what will it take, do we want this now or in the future?
   -
