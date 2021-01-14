@@ -4,7 +4,7 @@
 3. how to deal with musical examples
   - add new page in manual for these examples and add link from opcode to this musical example
 4. future of Slack manual channel
-  - tgrey: the future for me is slack.  i'm not interested in moving for multiple reasons.
+  - tgrey: the future for me is slack.  i'm not interested in moving for multiple reasons. Kevin is now owner of the Slack channel. Will other Csound channels be removed from Slack and #manual will be the only Slack Csound channel?
 5. time for a new request for musical examples
 6. must the manual remain a 'scientific' model or can it - like FLOSS- show some unexpected examples as well
 7. Personally i think that, as it is now, this meeting is still for the 3 of us, so that some decisions can be made without a democratic process
