@@ -8,7 +8,7 @@
   - add new page in manual for these examples and add link from opcode to this musical example
 4. future of Slack manual channel
   - tgrey: the future for me is slack.  i'm not interested in moving for multiple reasons. 
-  - Kevin is now owner of the Slack channel. What does this mean? Will other Csound channels be removed from Slack and #manual will be the only Slack Csound channel? 
+  - Kevin is now maintainer of the Slack channel. What does this mean? Will other Csound channels be removed from Slack and #manual will be the only Slack Csound channel? 
   - How do we keep relations with the other #documentation from Discord?
 5. time for a new request for musical examples
   -
