@@ -1,6 +1,6 @@
 1. review of committed examples to manual
   - possible release in a month or so
-  - hvs2 still has 2nd example FLTK
+  - hvs2 still has 2nd example FLTK. Shall we take that one out?
   - doubts about musical fof example
 2. how to deal with groups of opcodes and adding the same example to every member of this opcode, so that these opcodes can be compared
   -
