@@ -10,6 +10,7 @@
   - tgrey: the future for me is slack.  i'm not interested in moving for multiple reasons. 
   - Kevin is now maintainer of the Slack channel. What does this mean? Will other Csound channels be removed from Slack and #manual will be the only Slack Csound channel? 
   - How do we keep relations with the other #documentation from Discord?
+  - https://github.com/gogins/csound-extended-manual
 5. time for a new request for musical examples
   -
 6. must the manual remain a 'scientific' model or can it - like FLOSS- show some unexpected examples as well
