@@ -6,15 +6,15 @@
 2. how to deal with groups of opcodes and adding the same example to every member of this opcode, so that these opcodes can be compared
   - floor/ceil/round in 1 example under 3 names
 3. how to deal with musical examples
-  - add new page in manual for these examples and add link from opcode to this musical example
+  - add new page in manual for these examples and add link from opcode to this musical example/musical
 4. future of Slack manual channel
   - tgrey: the future for me is slack.  i'm not interested in moving for multiple reasons. 
   - Kevin is now maintainer of the Slack channel. What does this mean? Will other Csound channels be removed from Slack and #manual will be the only Slack Csound channel? 
-  - How do we keep relations with the other #documentation from Discord?
-  - https://github.com/gogins/csound-extended-manual
+  - How do we keep relations with the other #documentation from Discord? Menno copypastes
+  - https://github.com/gogins/csound-extended-manual. Contact Michael by Menno: what is going on? 
 5. time for a new request for musical examples
-  -
+  - after changes have been made with new section.
 6. must the manual remain a 'scientific' model or can it - like FLOSS- show some unexpected examples as well
-  -
-7. what about wanting to have a Play button for each example in the manual? Which people to contact, what will it take, do we want this now or in the future?
+  - not a classroom tutorial, basic example, basic-advanced, or different same on the same level
+
   -
