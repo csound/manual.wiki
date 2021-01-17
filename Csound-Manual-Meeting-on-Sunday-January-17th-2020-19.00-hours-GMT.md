@@ -1,17 +1,16 @@
 1. review of committed examples to manual
-  - possible release in a month or so, probably 2 months
-  - hvs2 still has 2nd example FLTK. Shall we take that one out? Menno makes a video on the workings.
-  - doubts about musical fof example: different section for musical examples, link to them in a examples/musical-examples
-  - better left right sample, midside sample
+  - possible release in a month or so, probably 2 months. Present condition of manual is ready to go.
+  - hvs2 still has 2nd example FLTK. Shall we take that one out? _Menno makes a video on the workings and we will make a decision based on that._
+  - about musical fof example: different section for musical examples, link to them a new folder: examples/musical-examples
+  - addition of 2 stereo samples to examples folder: better left right sample and midside sample
 2. how to deal with groups of opcodes and adding the same example to every member of this opcode, so that these opcodes can be compared
-  - (tgrey)floor/ceil/round in 1 example under 3 names
+  - _(tgrey)floor/ceil/round in 1 example under 3 names so user can compare and make the right decision based on this. Same example gets the s different names: floor.csd, ceil.csd and round.csd. _
 3. how to deal with musical examples
-  - (tgrey)add new page in manual for these examples and add link from opcode to this musical example/musical
+  - _tgrey adds new page in manual for these examples and add link from opcode to this musical example/musical_
 4. future of Slack manual channel
-  - tgrey: the future for me is slack.  i'm not interested in moving for multiple reasons. 
-  - Kevin is now maintainer of the Slack channel. What does this mean? Will other Csound channels be removed from Slack and #manual will be the only Slack Csound channel? 
-  - How do we keep relations with the other #documentation from Discord? Menno copypastes
-  - https://github.com/gogins/csound-extended-manual. Contact Michael by Menno: what is going on? 
+  - _Kevin is now maintainer of the Slack channel._ What does this mean? Will other Csound channels be removed from Slack and #manual will be the only Slack Csound channel? 
+  - How do we keep relations with the other #documentation from Discord? _Menno copypastes anything relevant that is mentioned in #documentation_
+  - https://github.com/gogins/csound-extended-manual. _Contact Michael by Menno: what is going on? Information on his this is done and_
 5. time for a new request for musical examples
   - after changes have been made with new section.
 6. must the manual remain a 'scientific' model or can it - like FLOSS- show some unexpected examples as well
