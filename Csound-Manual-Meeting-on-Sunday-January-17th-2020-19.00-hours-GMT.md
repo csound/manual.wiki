@@ -4,7 +4,7 @@
   - doubts about musical fof example: different section for musical examples, link to them in a examples/musical-examples
   - better left right sample, midside sample
 2. how to deal with groups of opcodes and adding the same example to every member of this opcode, so that these opcodes can be compared
-  -
+  - floor/ceil/round in 1 example under 3 names
 3. how to deal with musical examples
   - add new page in manual for these examples and add link from opcode to this musical example
 4. future of Slack manual channel
