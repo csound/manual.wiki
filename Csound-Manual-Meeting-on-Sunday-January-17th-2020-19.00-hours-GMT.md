@@ -4,7 +4,8 @@
   - about musical fof example: different section for musical examples, link to them a new folder: examples/musical-examples
   - addition of 2 stereo samples to examples folder: better left right sample and midside sample
 2. how to deal with groups of opcodes and adding the same example to every member of this opcode, so that these opcodes can be compared
-  - _(tgrey)floor/ceil/round in 1 example under 3 names so user can compare and make the right decision based on this. Same example gets the s different names: floor.csd, ceil.csd and round.csd. _
+  - taking a "group" like floor/ceil/round in 1 example under their 3 names, so user can compare and make the right choice which opcode to pick. Same example gets the different names: floor.csd, ceil.csd and round.csd.
+  - create a list of opcodes that are part of these groups
 3. how to deal with musical examples
   - _tgrey adds new page in manual for these examples and add link from opcode to this musical example/musical_
 4. future of Slack manual channel
@@ -16,4 +17,3 @@
 6. must the manual remain a 'scientific' model or can it - like FLOSS- show some unexpected examples as well
   - not a classroom tutorial, basic example, basic-advanced, or different same on the same level
 
-  -
