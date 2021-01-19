@@ -38,7 +38,7 @@ all of these could be guides for future examples, but we should be very careful 
 
 * send out **a message to the forum on a regular basis**, and to ask people to send in their reactions on existing, bad or missing examples or asking for musical examples
 
-* Loris opcodes: not maintained anymore. Should we move the pages over to the deprecated section?
+* Loris opcodes: not maintained anymore. Should we move the pages over to the deprecated section? Discussion with developers needed.
 
 * add a section of the manual that discusses **the caveats of the frontends**
 
