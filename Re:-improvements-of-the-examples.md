@@ -42,7 +42,7 @@ all of these could be guides for future examples, but we should be very careful 
 
 * add a section of the manual that discusses **the caveats of the frontends**
 
-* Suggetsion: **to link same kind of opcode** to the same example with all the variants:
+* Suggetsion: **to link same kind of opcode**, or groups, to the same example with all the variants:
 
     `outq1, outq2, outq3, outq4`
 
@@ -52,5 +52,5 @@ all of these could be guides for future examples, but we should be very careful 
 
     `ceil, round etc….`
 
-* new opcodes and manual pages have been added recently, these 2 examples both use the virtual keyboard and thus FLTK. We should ask for clarity from the developers on how they stand regarding FLTK or else it is not needed to change all those examples...
+* new opcodes and manual pages have been added recently, these 2 examples both use the **virtual keyboard and thus FLTK**. We should ask for clarity from the developers on how they stand regarding FLTK or else it is not needed to change all those examples...
 
