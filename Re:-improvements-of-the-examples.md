@@ -51,3 +51,6 @@ all of these could be guides for future examples, but we should be very careful 
     `in32, inh, etc`
 
     `ceil, round etc….`
+
+* new opcodes and manual pages have been added recently, these 2 examples both use the virtual keyboard and thus FLTK. We should ask for clarity from the developers on how they stand regarding FLTK or else it is not needed to change all those examples...
+
