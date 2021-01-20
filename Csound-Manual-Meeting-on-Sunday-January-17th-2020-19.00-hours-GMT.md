@@ -25,3 +25,4 @@ this feels like mopping the floor with the crane open- like they say here :sligh
 2. MidSide: Stefano created 2 wavs and 1 csd
 I think the right place to put them is: mentioning MIdSide on the page https://csound.com/manual/SigmodPanspatl.html?
 What about the UDO from Steven Yi?
+OR: 2 new opcodes for midside encoding and decoding
