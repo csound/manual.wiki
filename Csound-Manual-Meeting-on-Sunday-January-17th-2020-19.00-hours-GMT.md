@@ -18,7 +18,7 @@
   - not a classroom tutorial, basic example, basic-advanced, or different same on the same level
 
 
-Immediate Todo List:
+**Immediate Todo List:**
 1. 2 new opcodes and manual pages have been added
 the 2 examples both use the virtual keyboard and thus FLTK. We should ask for clarity from the developers on how they stand regarding FLTK or else it is not needed to change all those examples...
 this feels like mopping the floor with the crane open- like they say here :slightly_smiling_face: (edited) 
