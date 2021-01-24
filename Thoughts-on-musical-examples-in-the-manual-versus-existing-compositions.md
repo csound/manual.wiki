@@ -5,6 +5,10 @@ This is the task of the Csound manual team.
 
 * (tgrey) we can extract a portion as close to unaltered as possible of The Electric Priest (permission?) that shows a few different neat opcodes, and add some comments pointing to where the opcode is used then we can use that excerpt a few times
 
+* these are a few musical examples that can be part of /examples/musical:
+1. extract from Electric Priest by Tobias Enhus (example for fof)
+2. barmodel etude #2 from Richard Boulanger (example for barmodel)
+
 * thinking about new repo and a **better presentation** on the website **for compositions** in or/sco or csd. Also: FLAC files?
 There are a few websites already, containing these older compositions. Copyright?? What about recent compositions??
 How to expose these compositions better on the Csound opening page??
