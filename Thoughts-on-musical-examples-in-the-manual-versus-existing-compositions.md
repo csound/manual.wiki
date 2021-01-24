@@ -7,7 +7,7 @@ This is the task of the Csound manual team.
 
 * these are a few musical examples that can be part of /examples/musical:
 1. extract from Electric Priest by Tobias Enhus (example for fof)
-2. barmodel etude #2 from Richard Boulanger (example for barmodel)
+2. barmodel etude #2 from Richard Boulanger (example for barmodel, turnon)
 
 * thinking about new repo and a **better presentation** on the website **for compositions** in or/sco or csd. Also: FLAC files?
 There are a few websites already, containing these older compositions. Copyright?? What about recent compositions??
