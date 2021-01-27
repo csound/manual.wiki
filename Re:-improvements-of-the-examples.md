@@ -27,6 +27,12 @@ all of these could be guides for future examples, but we should be very careful 
 
 
 ***
+# Musical examples
+
+1. a new musical-examples folder in the top tree
+2. a new section above the Historical examples
+3. deletion of /examples/musical
+
 
 ***
 # Further thoughts
