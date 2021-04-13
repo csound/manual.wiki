@@ -1,2 +1,3 @@
 - MS opcodes examples: one ambient sample (Menno), one musical sample (Stefano)
 - check Review examples in Projects and put them in the manual
+- talk about relevance of musical examples (Menno)
