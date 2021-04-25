@@ -3,7 +3,8 @@
 - check Review examples in Projects and put them in the manual
 - talk about relevance of musical examples (Menno)
 - high res stereo sample (Stefano)
-- once musical example ??
+- one musical example ??
+- go thru https://github.com/csound/manual/projects/1
 
 6.15
 - Nothing to see here, we weren't doing this yet
