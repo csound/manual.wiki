@@ -1,0 +1,3 @@
+* a new stereo high res sample: 96kHz/24bits, thinking right now about drums
+* add loop points to some samples so this makes sense in sampler opcodes like loscil3
+* replace kickroll.wav as it is a bad stereo sample
