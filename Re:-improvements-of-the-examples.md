@@ -60,9 +60,8 @@ all of these could be guides for future examples, but we should be very careful 
 
 * send out **a message to the forum on a regular basis**, and to ask people to send in their reactions on existing, bad or missing examples or asking for musical examples
 
-* Loris opcodes: not maintained anymore. Should we move the pages over to the deprecated section? Discussion with developers needed.
+* Loris opcodes: not maintained anymore. Now in separated section Historical: samples and examples remain but are no longer looked after.
 
 * add a section of the manual that discusses **the caveats of the frontends**
 
-* new opcodes and manual pages have been added recently, these 2 examples both use the **virtual keyboard and thus FLTK**. We should ask for clarity from the developers on how they stand regarding FLTK or else it is not needed to change all those examples...
-
+* new opcodes and manual pages have been added recently, these 2 examples both use the **virtual keyboard and thus FLTK**. 
