@@ -31,7 +31,23 @@ all of these could be guides for future examples, but we should be very careful 
 
 1. a new musical-examples folder in the top tree
 2. a new section above the Historical examples
-3. deletion of /examples/musical
+3. deletion of /examples/musical??
+
+***
+# group examples
+
+1. opcodes that are nearly identical but have (slightly) different applications
+2. all the members of this group get the same group example as a secondary example, or at least NOT as the first example
+3. user can make better decision on which opcode is best suited for his/her needs, based on the group example
+4. candidates for the group example
+
+    `outq1, outq2, outq3, outq4`
+
+    `ampdb, ampdbfs, db, dbamp, dbfsamp`
+
+    `in32, inh, etc`
+
+    `ceil, round etc….`
 
 
 ***
@@ -47,16 +63,6 @@ all of these could be guides for future examples, but we should be very careful 
 * Loris opcodes: not maintained anymore. Should we move the pages over to the deprecated section? Discussion with developers needed.
 
 * add a section of the manual that discusses **the caveats of the frontends**
-
-* Suggetsion: **to link same kind of opcode**, or groups, to the same example with all the variants:
-
-    `outq1, outq2, outq3, outq4`
-
-    `ampdb, ampdbfs, db, dbamp, dbfsamp`
-
-    `in32, inh, etc`
-
-    `ceil, round etc….`
 
 * new opcodes and manual pages have been added recently, these 2 examples both use the **virtual keyboard and thus FLTK**. We should ask for clarity from the developers on how they stand regarding FLTK or else it is not needed to change all those examples...
 
