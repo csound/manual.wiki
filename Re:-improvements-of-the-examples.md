@@ -66,3 +66,11 @@ all of these could be guides for future examples, but we should be very careful 
 * add a section of the manual that discusses **the caveats of the frontends**
 
 * new opcodes and manual pages have been added recently, these 2 examples both use the **virtual keyboard and thus FLTK**. 
+
+
+# MIDI example solutions
+
+1. every “midi opcode” example could have 2 instruments: 1 with real time midi and 1 with a midi file…
+
+2. `-odac  -m0  --midi-key=4 --midi-velocity-amp=5 ; treat p4 and p5 as midi data`
+like mxadsr https://csound.com/manual/mxadsr.html
