@@ -55,9 +55,9 @@ all of these could be guides for future examples, but we should be very careful 
 ***
 
 
-# MIDI example
+# MIDI examples
 
-1. every “midi opcode” example could have 2 instruments: 1 with real time midi and 1 with a midi file…
+1. every “midi opcode” example could have 2 instruments: 1 with real time midi and 1 with a midi file. How to switch easily or how to manage midifile playing and 'playing along' with an active midi input port as well??
 
 2. `-odac  -m0  --midi-key=4 --midi-velocity-amp=5 ; treat p4 and p5 as midi data`
 like mxadsr https://csound.com/manual/mxadsr.html
