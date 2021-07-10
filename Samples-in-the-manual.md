@@ -3,3 +3,4 @@
 * replace kickroll.wav as it is a bad stereo sample
 * request for a modern drum loop. What is wrong with the present one?
 * look into sample with more noise and reverb so to de-noise it with GEN43 and pvstencil
+* add good samples for use in lpslot and lpinterp examples
