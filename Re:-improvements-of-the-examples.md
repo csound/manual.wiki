@@ -69,6 +69,11 @@ like mxadsr https://csound.com/manual/mxadsr.html
 
 * **FLTK is no longer available** on the Mac. FLTK should get a label so we can identify them and replace the examples (menno): there are quite a few FLTK opcodes in the manual, we could _at one point decide if they are deprecated or not_ and move them over to that section of the manual.  Lengthier discussions about FLTK here: https://github.com/csound/manual/wiki/FLTK-no-longer-supported-by-all-platforms--how-to-deal-with-it%3F
 
+Victor: widgets in FLTK seem OK on Linux but remain problematic in MacOS
+
+These will never work on MacOS because of threading issues. We cannot use them on that system
+and there is no solution for it.
+
 * **TCL/TK** (button,checkbox etc.) is not a serious replacement as it is hardly available on the 3 platforms
 
 * send out **a message to the forum on a regular basis**, and to ask people to send in their reactions on existing, bad or missing examples or asking for musical examples
