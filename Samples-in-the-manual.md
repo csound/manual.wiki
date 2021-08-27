@@ -10,6 +10,9 @@ Then we should resample to the standard of all examples (= 44.1 kHz) so that thi
 * look into sample with more noise and reverb so to de-noise it with GEN43 and pvstencil
 * add good samples for use in lpslot and lpinterp examples
 * Richard: Mary.wav is not normalized, dull, and have 1 second of silence before it begins - should be edited or replaced
+* Richard: We need a file that plays a melody or a scale - I have share oboeScale.aif (mono) and oboeScaleS.aif (stereo) for your consideration
+
+
 
 
 
