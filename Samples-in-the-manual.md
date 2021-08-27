@@ -9,6 +9,7 @@ Then we should resample to the standard of all examples (= 44.1 kHz) so that thi
 * request for a modern drum loop. What is wrong with the present one?
 * look into sample with more noise and reverb so to de-noise it with GEN43 and pvstencil
 * add good samples for use in lpslot and lpinterp examples
+* Richard: Mary.wav is not normalized, dull, and have 1 second of silence before it begins - should be edited or replaced
 
 
 
