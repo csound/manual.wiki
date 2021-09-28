@@ -10,9 +10,9 @@
 
 * check Dr.B remarks on wterrain2 and cntCreate. Just checked wterrain2 and i do not see the opcode in my build from October 15th. Regarding the cntCreate example, i copied it to a new issue so it won't get lost
 
-* 460, 454, 453, 452, 440, 439, 206 not highlighted
+* 460, 454, 453, 452, 440, 439, 206 not highlighted SOLVED< UPDATED PYGMENTS 
 
-* Loris: yes in manual, no as opcode --> deprecated section!
+* Loris: yes in manual, no as opcode --> deprecated section! SOLVED-NOW IN HISTORICAL OPCODES
 
 (tgrey):
 1. project workflow feedback?
