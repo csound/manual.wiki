@@ -49,9 +49,9 @@ all of these could be guides for future examples, but we should be very careful 
 
     `in32, inh, etc`
 
-    `ceil, round, int, floor`
+    `ceil, round, int, floor` --> done
 
-    `adsr, xadsr, madsr, mxadsr`
+    `adsr, xadsr, madsr, mxadsr` --> done
 
 
 ***
