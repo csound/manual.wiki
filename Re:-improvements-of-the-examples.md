@@ -20,6 +20,7 @@ all of these could be guides for future examples, but we should be very careful 
 
   If only one example file used:
 *     opcodename.csd - the most basic display of the essence of the opcode. Why does this opcodes exist? Why is it different from other (similar) opcodes, who needs it?
+*     opcodename-2.csd - another most basic display of the essence of the opcode. On the same level as opcodename.csd
   If there are multiple examples:
 *     opcodename.csd - the most basic display of the essence of the opcode. Why does this opcodes exist? Why is it different from other (similar) opcodes, who needs it?
 *     opcodename-advanced.csd - in what kind of situation/environment is the opcode needed? What is its interaction with other code?
