@@ -24,6 +24,7 @@ kickroll is used in these examples:
 
 
 * request for a **modern drum loop**. What is wrong with the present one? it is boring.
+**Replacements are drumMlp (mono looping drum) and drumSlp (stereo looping drum and replacement for kickroll.wav?)**
 * look into sample with more noise and reverb so to **de-noise it with GEN43** and pvstencil
 * add good samples for use in **lpslot and lpinterp** examples
 * **mary.wav** is not normalized, dull, and have 1 second of silence before it begins - should be edited or replaced. We need a file that plays a melody or a scale - I have share oboeScale.aif (mono) and oboeScaleS.aif (stereo) for your consideration
