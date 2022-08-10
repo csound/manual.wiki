@@ -16,6 +16,8 @@
 
 all of these could be guides for future examples, but we should be very careful if we change any existing examples.  iirc some opcodes don't respect 0dbfs.  There may be exceptions: some examples require sr = 96000 in case of aliasing. In that case i think it might be worth to add a comment why this sr is so high. AND we need to be careful changing examples historically. AND Perhaps we wrap the parts that need to be at that rate in a udo with setksmps=1
 
+*  all the examples that use **live input** - that use the -adc flag, make source a mono one: for one mic
+
 * **Example filenames:**
 
   If only one example file used:
