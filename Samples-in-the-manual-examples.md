@@ -41,7 +41,7 @@ replacement examples for mary:
 * sometimes, depending on the example, **replace fox.wav** with a quote from Max Mathews. Other replacement options are _marimba_ and _singFemale._
 
 
-* look into sample with more noise and reverb so to **de-noise it with GEN43** and pvstencil
+* look into sample with more noise and reverb so to **de-noise it with GEN43** and pvstencil. with a noisy quote from Max Mathews
 * add good samples for use in **lpslot and lpinterp** examples
 
 
