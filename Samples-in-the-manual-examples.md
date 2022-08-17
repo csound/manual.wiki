@@ -38,7 +38,7 @@ replacement examples for mary:
 `strcpyk.csd`
 `strindexk.csd`
 
-* sometimes, depending on the example, **replace fox.wav** with: John Cage: "invade areas where nothing is definite," and Max Mathews says something about how, with a computer one could make any sound that they imagine. Other options are _marimba_ and _singFemale._
+* sometimes, depending on the example, **replace fox.wav** with a quote from Max Mathews. Other replacement options are _marimba_ and _singFemale._
 
 
 * look into sample with more noise and reverb so to **de-noise it with GEN43** and pvstencil
