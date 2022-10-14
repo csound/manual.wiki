@@ -7,3 +7,12 @@ What is the best approach solving this?
 * how to treat the FLTK opcode manual entries?
 (tgrey): i think FLTK manual entries should be treated the same as any core opcode as it reaches it's end of life.  no reason to delete them unless the core devs decide it gets removed entirely due to support issues.
 * FLTK, including Virual Keyboard, will be phased out.
+* replace realtime midi respons:
+`instr 1`
+`kres sensekey`
+`if kres == 101 then `
+`; sends a score 'e' if 'e' on the keyboard is pressed`
+`event "e",0,0,1`
+`endif`
+`endin`
+`schedule 1,0,-1`
