@@ -2,7 +2,7 @@
 1. ideally these should be short and concise examples, possibly around 30-60 seconds long or so and not excessive on score line entries.  
 2. They can be composed in any musical style, but should still be able to showcase a specific opcode.
 This is the task of the Csound manual team.
-3. Text for musical example: "A musical example featuring the fof opcode: TheElectricPriest_Enhus.csd.  It is an excerpt from 'The Electric Priest' by Tobias Enhus.". This means: TITLE then _NAME CREATOR then .csd
+3. Text for musical example: "A musical example featuring the fof opcode: TheElectricPriest_Enhus.csd.  It is an excerpt from 'The Electric Priest' by Tobias Enhus.". So format is: TITLE then _NAME CREATOR then .csd
 4. thinking about **new repo**  DONE --> /examples/musical
 5. if soundfiles are needed in the musical example, they should be turned into FLAC files to minimize file size.
 
