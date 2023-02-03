@@ -2,7 +2,7 @@
 **replace kickroll.wav** as it is a bad stereo sample
 This new sample will have qualities to better explain the examples of the manual, like for example the MS opcodes.
 Problem with kickroll.wav is that it is 'just not stereo enough'
-* request for a **modern drum loop**. What is wrong with the present one? it is boring. 
+* request for a **modern drum loop**. What is wrong with the present one? it is boring. <br>
 **Replacements are drumMlp (mono looping drum) and drumSlp (stereo looping drum)**
 kickroll is used in these examples:
 
