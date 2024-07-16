@@ -10,10 +10,15 @@ What is the best approach solving this?
 * replace realtime midi respons with keyboard keys!:
 
 `instr 1`
+
 `kres sensekey`
-`if kres == 101 then `
-`; sends a score 'e' if 'e' on the keyboard is pressed`
+
+`if kres == 101 then ; sends a score 'e' if 'e' on the keyboard is pressed`
+
 `event "e",0,0,1`
+
 `endif`
+
 `endin`
+
 `schedule 1,0,-1`
