@@ -6,7 +6,7 @@ We still have Barry's historical preface here.
 * Write a new preface
 * Put Barry's historical preface (if possible with the year - 1996?) in an own item afterwards
 ## History of the Canonical Csound Reference Manual
-ok
+* ok
 ## Copyright Notice
 * Remove mentions of CsoundAC
 * Add present time (1991-2024 rather than 1991-2008 ...)
@@ -24,18 +24,18 @@ That is definitely very important. Suggestion:
 * By the way: here 1984 is said to be the birth of Csound ... =)
 * This introduction is outdated in many ways, and mostly repeats historical facts: REMOVE?
 ## The Csound Command
-ok
+* ok
 ### Order of Precedence
-small updates (CSOUND7RC etc)
+* small updates (CSOUND7RC etc)
 ### Description of the command syntax
-small updates
+* small updates
 ### Csound command line
 * I think the title is not consistent. The usage of Csound in terminal was explained in the previous section.
 * Title suggestion: *Command line flags / Options (alphabetically)*
 ### Command-line Flags (by Category)
 * Title suggestion: *Command line flags / Options (by category)*
 ### Csound Environment Variables
-In general good; needs some updates.
+* In general good; needs some updates.
 ### Unified File Format for Orchestras and Scores
 * Remove the HTML paragraph?
 ### Command Line Parameter File (.csound6rc)
@@ -57,30 +57,30 @@ In general good; needs some updates.
 #### Optimizing I/O Latency
 * I think this is good; perhaps small additions needed
 ### Realtime I/O on Linux / Mac / Windows
-I am not very happy with these platform dependent descriptions.
-Remove? Move to FLOSS Manual? (See [https://flossmanual.csound.com/how-to](https://flossmanual.csound.com/how-to))
+* I am not very happy with these platform dependent descriptions.
+* Remove? Move to FLOSS Manual? (See [https://flossmanual.csound.com/how-to](https://flossmanual.csound.com/how-to))
 ### Realtime I/O with JACK
-More or less the same question
+* More or less the same question
 ## Configuring
-This is outdated. Remove?
+* This is outdated. Remove?
 ## Syntax of the Orchestra
 * here is a lot which must be modified and updated
 ### Orchestra Header Statements
 * more or less ok, just some improvements
 ### Instrument and Opcode Block Statements
-ok
+* ok
 ### Ordinary Statements
-it is a bit abstract but ok
+* it is a bit abstract but ok
 ### Types, Constants and Variables
-needs some updates but in general ok
+* needs some updates but in general ok
 ### Expressions
-ok
+* ok
 ### Directories and Files
-ok
+* ok
 ### Nomenclature
-ok
+* ok
 ### Orchestra Macros
-ok
+* ok
 ### Named Instruments
 * should be rewritten
 * might be better to have together with numbered instruments
@@ -92,4 +92,28 @@ ok
 ### Function Syntax
 * needs update for CS7
 ### UDP Server
-good
+* good
+## The Standard Numeric Score
+* needs some updates
+### Preprocessing of Standard Score
+* I think it's fine; perhaps small updates
+### Score Statements
+* fine
+### Next-P and Previous-P Symbols
+* ok
+### Ramping
+* ok
+### Score Macros
+* the description is good but the formatting follows the paradigm of a manual page rather than being a part of this introduction
+### Multiple File Score
+* same
+### Evaluation of Expressions
+* same
+### Strings in p-fields
+* can be removed I think
+## Front Ends
+* would it be better to point here to the download page at csound.com or to [https://flossmanual.csound.com/how-to/installation](https://flossmanual.csound.com/how-to/installation)?
+## Building Csound
+*the content is ok; not sure it is necessary here though
+## Csound Links
+* same question: should it have a place in the reference manual, or on the website
