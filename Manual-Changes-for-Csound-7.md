@@ -64,3 +64,32 @@ More or less the same question
 ## Configuring
 This is outdated. Remove?
 ## Syntax of the Orchestra
+* here is a lot which must be modified and updated
+### Orchestra Header Statements
+* more or less ok, just some improvements
+### Instrument and Opcode Block Statements
+ok
+### Ordinary Statements
+it is a bit abstract but ok
+### Types, Constants and Variables
+needs some updates but in general ok
+### Expressions
+ok
+### Directories and Files
+ok
+### Nomenclature
+ok
+### Orchestra Macros
+ok
+### Named Instruments
+* should be rewritten
+* might be better to have together with numbered instruments
+### User Defined Opcodes (UDO)
+* needs to be changed for CS7
+* at the end should also mention other UDO collections, like from Steven and Jeanette
+### Vectors and Arrays
+* must be rewritten
+### Function Syntax
+* needs update for CS7
+### UDP Server
+good
